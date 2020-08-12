@@ -1,5 +1,10 @@
 /* CSS files add styling rules to your content */
 
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
 body {
   font-family: "Crete Round", serif;
   margin: 2em;
@@ -32,10 +37,19 @@ h2 {
   background: #B0D0D3;
 }
 
-#picture-img {
-  border-radius: 10px;
-  background: #B0D0D3;
-  padding: 10px;
+/* image borders */
+img {
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  padding: 8px;
+  width: 150px;
 }
 
-
+/* other designs and stuff */
+.topheader {
+  background-image: linear-gradient(white, white);
+  display: flex;
+  flex-direction: column;
+  padding: 4em;
+  flex-shrink: 3;
+}
