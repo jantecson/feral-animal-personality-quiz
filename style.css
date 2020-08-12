@@ -17,6 +17,11 @@ h1 {
   color: #C08497;
 }
 
+p {
+  font-style: serif;
+  color: #C08497;
+}
+
 h2 {
   margin-top: 2em; 
   color: #C08497;
@@ -26,7 +31,7 @@ button {
   background-color: #F7E3AF;
   color: #123773;
   border-radius: 10px; 
-  border-color: white;
+  border-color: #B0D0D3;
   padding: 4px;
 }
 
@@ -56,7 +61,7 @@ img {
 
 /* other designs and stuff */
 .topheader {
-  background-image: linear-gradient(white, white);
+  background-image: linear-gradient(white, #fcfcfc);
   display: flex;
   flex-direction: column;
   padding: 4em;

@@ -100,19 +100,19 @@ function opossum() {
 var result = document.getElementById("result");
 function updateResult(){
  if (raccoonScore >= 3){
-         result.innerHTML = "Raccoon!!";
+         result.innerHTML = "♡ Raccoon!! ♡";
  }
  else if(ratScore >=3){
-        result.innerHTML = "Rat!!";
+        result.innerHTML = "♡ Rat!! ♡";
  }
  else if(opossumScore >=3){
-    result.innerHTML = "Opossum!!";
+    result.innerHTML = "♡ Opossum!! ♡";
  }
  else if (skunkScore>= 3){
-    result.innerHTML = "Skunk!!";
+    result.innerHTML = "♡ Skunk!! ♡";
  }
  else{
-    result.innerHTML = "Smh my head... apprently you are not a feral animal. Try again later.";
+    result.innerHTML = "Smh my head... apprently you are not a feral animal. Try again later :\\";
  }
 }
 
