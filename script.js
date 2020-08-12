@@ -104,7 +104,7 @@ function updateResult(){
     result.innerHTML = "Skunk!!";
  }
  else{
-    result.innerHTML = "Hmm.. The Sorting Hat is confused. Try again later.";
+    result.innerHTML = "Smh my head... apprently you are not a feral animal. Try again later.";
  }
 }
 
