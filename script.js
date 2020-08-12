@@ -28,7 +28,10 @@ var q3a3 = document.getElementById("q3a3");
 var q3a4 = document.getElementById("q3a4");
 
 // DOM for fourth question
-
+var q4a1 = document.getElementById("q4a1");
+var q4a2 = document.getElementById("q4a2");
+var q4a3 = document.getElementById("q4a3");
+var q4a4 = document.getElementById("q4a4");
 
 
 //#TODO: Add Event Listeners to your answer choice variables.
@@ -112,4 +115,70 @@ function result1(){
   
   
   
+}
+
+//restarting da quiz
+var restart = document.getElementById("restart");
+restart.addEventListener("click", restartQuiz);
+                                  
+function restartQuiz() {
+  result.innerHTML = "Your result is..."; 
+  questionCount = 0; 
+  raccoonScore = 0;
+  ratScore = 0;
+  opossumScore = 0;
+  skunkScore = 0;
+  enableQuestions(); 
+}
+
+//disabling buttons after choosing something :o
+function disableQ1() {
+  q1a1.disabled = true;
+  q1a2.disabled = true;
+  q1a3.disabled = true;
+  q1a4.disabled = true;
+}
+
+q1a1.addEventListener("click", disableQ1);
+q1a2.addEventListener("click", disableQ1);
+q1a3.addEventListener("click", disableQ1);
+q1a4.addEventListener("click", disableQ1);
+
+function disableQ2() {
+  q2a1.disabled = true;
+  q2a2.disabled = true;
+  q2a3.disabled = true;
+  q2a4.disabled = true;
+}
+
+q2a1.addEventListener("click", disableQ2);
+q2a2.addEventListener("click", disableQ2);
+q2a3.addEventListener("click", disableQ2);
+q2a4.addEventListener("click", disableQ2);
+
+function disableQ3() {
+  q3a1.disabled = true;
+  q3a2.disabled = true;
+  q3a3.disabled = true;
+  q3a4.disabled = true;
+}
+
+q3a1.addEventListener("click", disableQ3);
+q3a2.addEventListener("click", disableQ3);
+q3a3.addEventListener("click", disableQ3);
+q3a4.addEventListener("click", disableQ3);
+
+function enableQuestions() {
+  q1a1.disabled = false;
+  q1a2.disabled = false;
+  q1a3.disabled = false;
+  q1a4.disabled = false;
+  q2a1.disabled = false;
+  q2a2.disabled = false;
+  q2a3.disabled = false;
+  q2a4.disabled = false;
+  q3a1.disabled = false;
+  q3a2.disabled = false;
+  q3a3.disabled = false;
+  q3a4.disabled = false;
 }
