@@ -2,10 +2,10 @@
 //This is where you will define the variables you will be using in your project.
 //#TODO: Create four variables to track each possible quiz outcome
 var questionCount = 0;
-var result1Score = 0;
-var result2Score = 0;
-var result3Score = 0;
-var result4Score = 0;
+var foodScore = 0;
+var placeScore = 0;
+var itemScore = 0;
+// if ya have time, add this var result4Score = 0;
 
 
 //#TODO: Use the DOM to create variables for the first quiz question.
