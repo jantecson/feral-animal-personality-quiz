@@ -33,6 +33,11 @@ var q4a2 = document.getElementById("q4a2");
 var q4a3 = document.getElementById("q4a3");
 var q4a4 = document.getElementById("q4a4");
 
+//DOM for fifth question
+var q5a1 = document.getElementById("q5a1");
+var q5a2 = document.getElementById("q5a2");
+var q5a3 = document.getElementById("q5a3");
+var q5a4 = document.getElementById("q5a4");
 
 //#TODO: Add Event Listeners to your answer choice variables.
 
@@ -56,13 +61,18 @@ q4a2.addEventListener("click", raccoon);
 q4a3.addEventListener("click", skunk);
 q4a4.addEventListener("click", rat);
 
+q5a1.addEventListener("click", raccoon);
+q5a2.addEventListener("click", opossum);
+q5a3.addEventListener("click", rat);
+q5a4.addEventListener("click", skunk);
+
 //the function stuff going crazy yuhhhh
 
 function raccoon() {
   raccoonScore += 1;
   questionCount += 1;
   
-  if (questionCount >= 4){
+  if (questionCount >= 5){
       updateResult();
   }
 }
@@ -71,7 +81,7 @@ function rat() {
   ratScore += 1;
   questionCount += 1;
   
-  if (questionCount >= 4){
+  if (questionCount >= 5){
       updateResult();
   }
 }
@@ -80,7 +90,7 @@ function skunk() {
   skunkScore += 1;
   questionCount += 1;
   
-  if (questionCount >= 4){
+  if (questionCount >= 5){
       updateResult();
   }
 }
@@ -89,7 +99,7 @@ function opossum() {
   opossumScore += 1;
   questionCount += 1;
   
-  if (questionCount >= 4){
+  if (questionCount >= 5){
       updateResult();
   }
 }
@@ -185,6 +195,18 @@ q4a2.addEventListener("click", disableQ4);
 q4a3.addEventListener("click", disableQ4);
 q4a4.addEventListener("click", disableQ4);
 
+function disableQ5() {
+  q5a1.disabled = true;
+  q5a2.disabled = true;
+  q5a3.disabled = true;
+  q5a4.disabled = true;
+}
+
+q5a1.addEventListener("click", disableQ5);
+q5a2.addEventListener("click", disableQ5);
+q5a3.addEventListener("click", disableQ5);
+q5a4.addEventListener("click", disableQ5);
+
 function enableQuestions() {
   q1a1.disabled = false;
   q1a2.disabled = false;
@@ -202,4 +224,8 @@ function enableQuestions() {
   q4a2.disabled = false;
   q4a3.disabled = false;
   q4a4.disabled = false;
+  q5a1.disabled = false;
+  q5a2.disabled = false;
+  q5a3.disabled = false;
+  q5a4.disabled = false;
 }
