@@ -1,24 +1,41 @@
 /* CSS files add styling rules to your content */
 
 body {
-  font-family: "Benton Sans", "Helvetica Neue", helvetica, arial, sans-serif;
+  font-family: "Crete Round", serif;
   margin: 2em;
+  background-color: #F3EEC3;
+  text-align: center;
 }
 
 h1 {
-  font-style: italic;
-  color: #373fff;
+  font-style: serif;
+  color: #C08497;
 }
 
 h2 {
   margin-top: 2em; 
+  color: #C08497;
 }
 
 .question {
   display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
   margin-top: 2em;
 }
   
 .answer-choice img {
+  width: auto;
   height: 10em;
+  margin: 1em;
+  border-radius: 20px;
+  background: #B0D0D3;
 }
+
+#picture-img {
+  border-radius: 10px;
+  background: #B0D0D3;
+  padding: 10px;
+}
+
+
