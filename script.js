@@ -51,13 +51,18 @@ q3a2.addEventListener("click", opossum);
 q3a3.addEventListener("click", rat);
 q3a4.addEventListener("click", skunk);
 
+q4a1.addEventListener("click", opossum);
+q4a2.addEventListener("click", raccoon);
+q4a3.addEventListener("click", skunk);
+q4a4.addEventListener("click", rat);
+
 //the function stuff going crazy yuhhhh
 
 function raccoon() {
   raccoonScore += 1;
   questionCount += 1;
   
-  if (questionCount >= 3){
+  if (questionCount >= 4){
       updateResult();
   }
 }
@@ -66,7 +71,7 @@ function rat() {
   ratScore += 1;
   questionCount += 1;
   
-  if (questionCount >= 3){
+  if (questionCount >= 4){
       updateResult();
   }
 }
@@ -75,7 +80,7 @@ function skunk() {
   skunkScore += 1;
   questionCount += 1;
   
-  if (questionCount >= 3){
+  if (questionCount >= 4){
       updateResult();
   }
 }
@@ -84,7 +89,7 @@ function opossum() {
   opossumScore += 1;
   questionCount += 1;
   
-  if (questionCount >= 3){
+  if (questionCount >= 4){
       updateResult();
   }
 }
@@ -94,16 +99,16 @@ function opossum() {
 //#TODO: Define quiz functions here
 var result = document.getElementById("result");
 function updateResult(){
- if (raccoonScore >= 2){
+ if (raccoonScore >= 3){
          result.innerHTML = "Raccoon!!";
  }
- else if(ratScore >=2){
+ else if(ratScore >=3){
         result.innerHTML = "Rat!!";
  }
- else if(opossumScore >=2){
+ else if(opossumScore >=3){
     result.innerHTML = "Opossum!!";
  }
- else if (skunkScore>= 2){
+ else if (skunkScore>= 3){
     result.innerHTML = "Skunk!!";
  }
  else{
@@ -168,6 +173,18 @@ q3a2.addEventListener("click", disableQ3);
 q3a3.addEventListener("click", disableQ3);
 q3a4.addEventListener("click", disableQ3);
 
+function disableQ4() {
+  q4a1.disabled = true;
+  q4a2.disabled = true;
+  q4a3.disabled = true;
+  q4a4.disabled = true;
+}
+
+q4a1.addEventListener("click", disableQ4);
+q4a2.addEventListener("click", disableQ4);
+q4a3.addEventListener("click", disableQ4);
+q4a4.addEventListener("click", disableQ4);
+
 function enableQuestions() {
   q1a1.disabled = false;
   q1a2.disabled = false;
@@ -181,4 +198,8 @@ function enableQuestions() {
   q3a2.disabled = false;
   q3a3.disabled = false;
   q3a4.disabled = false;
+  q4a1.disabled = false;
+  q4a2.disabled = false;
+  q4a3.disabled = false;
+  q4a4.disabled = false;
 }
