@@ -106,7 +106,7 @@ function opossum() {
 
 
 
-//#TODO: Define quiz functions here
+//yuhhhhhhhhhh get into it conditionals ah hah ha
 var result = document.getElementById("result");
 function updateResult(){
  if (raccoonScore >= 3){
